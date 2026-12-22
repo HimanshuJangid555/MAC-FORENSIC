@@ -1,0 +1,15 @@
+HJ MAC FORENSICS (MACSHIELD Forensics & Guard) — Proprietary Software License
+
+Copyright (c) 2026 Himanshu Sharma (HJ). All Rights Reserved.
+
+Permission is granted to download, install, and execute the official compiled
+macOS distribution ("HJ MAC FORENSICS" / "MAC FORENSICS.app") strictly for
+personal, educational, incident-response, and authorized digital forensic use.
+
+Restrictions:
+1. You may not decompile, disassemble, reverse-engineer, or redistribute modified
+   binaries of this software.
+2. You may only run digital forensic scans on systems and data you own or have
+   explicit legal authorization to examine.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

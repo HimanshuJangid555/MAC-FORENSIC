@@ -39,13 +39,21 @@
 | **Linux** | *Not compiled in current release* | Native forensic engines target Apple macOS frameworks (`APFS`, `TCC`, `Unified Logs`, `libproc`, `CommonCrypto`) |
 | **Android / iOS Phone App** | *Not packaged in current release* | Authorized iPhone/iPad local backup forensics is built directly into the macOS desktop application |
 
-### How to Download & Install on macOS
+### Option A — 1-Line Terminal Auto-Install (Fastest & Zero Gatekeeper Warnings)
 
-1. Click **[`HJ_MAC_FORENSICS_AppleSilicon_Universal.dmg`](HJ_MAC_FORENSICS_AppleSilicon_Universal.dmg)** above, then click **Download raw file**.
+Paste this single command into **Terminal** on macOS (Apple Silicon M1–M4 or Intel). It downloads the latest Universal DMG, installs `MAC FORENSICS.app` into `/Applications`, clears macOS quarantine flags automatically, creates `~/.local/bin/mac-forensics`, and launches the app:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/HimanshuJangid555/MAC-FORENSIC/main/install.sh | bash
+```
+
+### Option B — Visual DMG Installer (Drag & Drop or One-Click Script)
+
+1. Download **[`HJ_MAC_FORENSICS_AppleSilicon_Universal.dmg`](https://github.com/HimanshuJangid555/MAC-FORENSIC/releases/latest)** (from **Releases**) or directly from [`HJ_MAC_FORENSICS_AppleSilicon_Universal.dmg`](HJ_MAC_FORENSICS_AppleSilicon_Universal.dmg).
 2. Double-click the downloaded `.dmg` file to mount the **HJ MAC FORENSICS** installer volume.
-3. Drag **`MAC FORENSICS.app`** onto the **`Applications`** folder shortcut inside the installer window.
-4. Open **`MAC FORENSICS.app`** from your **Applications** folder:
-   - *First-launch Gatekeeper note:* Because this build uses a local ad-hoc code signature, if macOS asks to verify an unidentified developer, **Right-Click `MAC FORENSICS.app` → Open → Open** once.
+3. Either:
+   - **Double-click `Install & Launch MAC FORENSICS.command`** inside the DMG (automatically installs to `/Applications`, fixes Gatekeeper quarantine, and launches the app), **OR**
+   - Drag **`MAC FORENSICS.app`** onto **`Applications`** (on first launch, **Right-Click `MAC FORENSICS.app` → Open → Open** once).
 
 ---
 
